@@ -1,0 +1,11 @@
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\bin\Debug\net8.0\Convertors.deps.json
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\bin\Debug\net8.0\Convertors.dll
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\bin\Debug\net8.0\Convertors.pdb
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.AssemblyInfoInputs.cache
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.AssemblyInfo.cs
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.csproj.CoreCompileInputs.cache
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.dll
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\refint\Convertors.dll
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\Convertors.pdb
+C:\Users\stud7korp2\Desktop\Convertor\Convertor\obj\Debug\net8.0\ref\Convertors.dll
